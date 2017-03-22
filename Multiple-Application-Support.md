@@ -30,7 +30,6 @@ determines which additional attributes are required as well as setting reasonabl
 
 - ``CERTIFICATE``: Absolute path to your APNS certificate file. Certificates with passphrases are not supported. Required.
 - ``HOST``: The hostname used for the APNS sockets. Optional, defaults to ``gateway.push.apple.com``.
-   - optional, 
 - ``PORT``: The port used along with APNS_HOST. Optional, defaults to 2195.
 - ``ERROR_TIMEOUT``: The timeout on APNS sockets. Optional.
 
