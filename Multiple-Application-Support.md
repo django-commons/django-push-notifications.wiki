@@ -24,6 +24,21 @@ The dictionary key is the `APPLICATION_ID`. It may contain alphanumeric characte
 The value is a dictionary that must contain the key `PLATFORM`. PLATFORM must be one of APNS, FCM, GCM, or WNS. PLATFORM
 determines which additional attributes are required as well as setting reasonable defaults for any optional settings.
 
+```
+PUSH_NOTIFICATIONS_SETTINGS = {
+  # Load and process all PUSH_NOTIFICATIONS_SETTINGS using the AppConfig manager.
+  "CONFIG": "push_notifications.conf.AppConfig"
+
+  # collection of all defined applications
+  "APPLICATIONS": {
+    "<APPLICATION_ID>": {
+      # PLATFORM (required) determines what additional settings are required.
+      "PLATFORM": "<PLATFORM>",
+    },
+  }
+}
+```
+
 ### Platform settings
 
 **APNS**
@@ -51,21 +66,6 @@ determines which additional attributes are required as well as setting reasonabl
 
 - ``PACKAGE_SECURITY_KEY``: TODO
 - ``SECRET_KEY``: TODO
-
-```
-PUSH_NOTIFICATIONS_SETTINGS = {
-  # Load and process all PUSH_NOTIFICATIONS_SETTINGS using the AppConfig manager.
-  "CONFIG": "push_notifications.conf.AppConfig"
-
-  # collection of all defined applications
-  "APPLICATIONS": {
-    "<APPLICATION_ID>": {
-      # PLATFORM (required) determines what additional settings are required.
-      "PLATFORM": "<PLATFORM>",
-    },
-  }
-}
-```
 
 ## Simple Application settings
 
