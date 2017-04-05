@@ -27,7 +27,7 @@ determines which additional attributes are required as well as setting reasonabl
 ```
 PUSH_NOTIFICATIONS_SETTINGS = {
   # Load and process all PUSH_NOTIFICATIONS_SETTINGS using the AppConfig manager.
-  "CONFIG": "push_notifications.conf.AppConfig"
+  "CONFIG": "push_notifications.conf.AppConfig",
 
   # collection of all defined applications
   "APPLICATIONS": {
@@ -74,7 +74,7 @@ This example mirrors the original settings behavior. One application per platfor
 ```
 PUSH_NOTIFICATIONS_SETTINGS = {
   # Load and process all PUSH_NOTIFICATIONS_SETTINGS using the AppConfig manager.
-  "CONFIG": "push_notifications.conf.AppConfig"
+  "CONFIG": "push_notifications.conf.AppConfig",
 
   # collection of all defined applications
   "APPLICATIONS": {
@@ -114,7 +114,7 @@ application that is being phased out. There are two applications for Android. Th
 ```
 PUSH_NOTIFICATIONS_SETTINGS = {
   # Load and process all PUSH_NOTIFICATIONS_SETTINGS using the AppConfig manager.
-  "CONFIG": "push_notifications.conf.AppConfig"
+  "CONFIG": "push_notifications.conf.AppConfig",
 
   # collection of all defined applications
   "APPLICATIONS": {
