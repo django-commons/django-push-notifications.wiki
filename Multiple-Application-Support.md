@@ -1,4 +1,4 @@
-Multiple Application Support requires Django Push Notifications 1.5 (unreleased, PR #370).
+Multiple Application Support requires Django Push Notifications 1.5.
 
 Technically, Django Push Notifications has supported multiple applications for a while but was
 limited to a single application for each platform. This document will show you how to configure
