@@ -48,6 +48,7 @@ PUSH_NOTIFICATIONS_SETTINGS = {
 - ``PORT``: The port used along with APNS_HOST. Optional, defaults to 2195.
 - ``ERROR_TIMEOUT``: The timeout on APNS sockets. Optional.
 - ``TOPIC``: The topic of the remote notification, which is typically the bundle ID for your app. If you omit this header and your APNs certificate does not specify multiple topics, the APNs server uses the certificate’s Subject as the default topic.  
+- ``USE_SANDBOX``: Use 'api.development.push.apple.com', instead of default host 'api.push.apple.com'. Optional, Default to False. 
 
 **FCM**
 
