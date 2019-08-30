@@ -1,4 +1,4 @@
 # Topics
 
 
-[Multiple Application Support](Multiple-Application-Support.md) - Support Multiple Mobile Applications
+[Multiple Application Support](Multiple-Application-Support) - Support Multiple Mobile Applications
