@@ -1,3 +1,4 @@
-Welcome to the django-push-notifications wiki!
+# Topics
+
 
 [Multiple Application Support](Multiple-Application-Support.md) - Support Multiple Mobile Applications
